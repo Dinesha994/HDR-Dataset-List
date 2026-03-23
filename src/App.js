@@ -54,7 +54,7 @@ function App() {
         />
       </div>
   
-      {/* ERROR MESSAGE */}
+      { /* ERROR MESSAGE */}
       {error && <p className="error">{error}</p>}
   
       {/* LOADING STATE */}

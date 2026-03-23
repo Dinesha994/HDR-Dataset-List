@@ -1,6 +1,6 @@
 # HDR Dataset List
 
-This project is a React-based web application that displays dataset metadata from HDR UK.
+This project is a React-based web application that displays dataset metadata from HDR UK. It fetches data from a public API and presents it in a clean, searchable, and user-friendly table.
 
 ## Features
 - Fetches dataset metadata from a public JSON API
@@ -11,7 +11,10 @@ This project is a React-based web application that displays dataset metadata fro
   - Access Rights link
 - Search functionality (filters datasets dynamically)
 - "Read More" toggle for long descriptions
+- Error handling for failed API requests
+- Loading state while fetching data
 - Clean and responsive table UI
+
 
 ## Tech Stack
 - React
